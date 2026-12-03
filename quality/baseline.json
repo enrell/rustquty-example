@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1",
+  "createdAt": "2026-12-03T23:53:32Z",
+  "rustqutyVersion": "0.5.0",
+  "thresholds": {
+    "fmt": {
+      "mustPass": true
+    },
+    "clippy": {
+      "maxWarnings": 0
+    },
+    "tests": {
+      "maxFailures": 0
+    },
+    "coverage": {
+      "minLinePercent": 100.0
+    },
+    "deny": {
+      "maxBanned": 0,
+      "maxLicenseViolations": 0
+    },
+    "audit": {
+      "maxVulnerabilities": 0,
+      "maxCritical": 0
+    },
+    "hack": {
+      "mustPass": true
+    },
+    "mutants": {
+      "minScore": 0.0
+    },
+    "duplicates": {
+      "maxDuplicateLines": 0
+    },
+    "loc": {
+      "maxLineLength": 120
+    },
+    "size": {
+      "maxLinesPerFile": 43,
+      "maxCodeLinesPerFile": 35,
+      "maxLinesPerFunction": 14,
+      "maxParametersPerFunction": 1
+    },
+    "complexity": {
+      "maxCyclomaticPerFunction": 3,
+      "maxNestingDepth": 1
+    }
+  }
+}
