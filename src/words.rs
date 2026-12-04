@@ -16,6 +16,13 @@ pub fn longest_word(text: &str) -> Option<&str> {
         .max_by_key(|word| word.chars().count())
 }
 
+/// Check whether `word` reads the same forwards and backwards,
+/// ignoring ASCII letter case.
+pub fn is_palindrome(word: &str) -> bool {
+    let normalized: Vec<char> = word.to_ascii_lowercase().chars().collect();
+    normalized.iter().eq(normalized.iter().rev())
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -37,5 +44,13 @@ mod tests {
     fn finds_longest_word() {
         assert_eq!(longest_word("a bb ccc dd"), Some("ccc"));
         assert_eq!(longest_word(""), None);
+    }
+
+    #[test]
+    fn detects_palindromes() {
+        assert!(is_palindrome("level"));
+        assert!(is_palindrome("Racecar"));
+        assert!(!is_palindrome("rust"));
+        assert!(is_palindrome(""));
     }
 }
